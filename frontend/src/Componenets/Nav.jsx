@@ -142,7 +142,7 @@ function Nav() {
             <img
               src={Slogo.png}
               alt="logo"
-              className="w-[90px] cursor-pointer"
+              className="w-[40px] cursor-pointer"
               onClick={() => navigate("/")}
             />
             <form
