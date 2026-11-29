@@ -139,12 +139,11 @@ function Nav() {
         <div className="hidden md:flex h-full items-center px-6 lg:px-[96px]">
           {/* left part: logo + search */}
           <div className="flex items-center gap-[10px]">
-            <img
-              src={Slogo.png}
-              alt="logo"
-              className="w-[40px] cursor-pointer"
-              onClick={() => navigate("/")}
-            />
+            <div className="flex items-center gap-[10px]">
+          <img src={Slogo} alt="Logo" className="w-[40px] h-[40px] object-contain cursor-pointer"
+        onClick={() => navigate("/")}
+      />
+    </div>
             <form
               className="relative flex items-center gap-[8px] w-[240px] lg:w-[280px] h-[38px] bg-[#e9ecef] rounded-md px-[12px]"
               onSubmit={(e) => {
