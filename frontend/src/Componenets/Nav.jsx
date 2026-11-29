@@ -140,7 +140,7 @@ function Nav() {
           {/* left part: logo + search */}
           <div className="flex items-center gap-[10px]">
             <img
-              src={Slogo}
+              src={Slogo.png}
               alt="logo"
               className="w-[40px] cursor-pointer"
               onClick={() => navigate("/")}
