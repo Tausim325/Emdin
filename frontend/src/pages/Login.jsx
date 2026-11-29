@@ -44,7 +44,7 @@ function Login() {
 
   return (
     <div className="w-full min-h-screen bg-[#8a8ac2] pb-[40px] flex flex-col items-center justify-start gap-[10px]">
-      <div className="p-[30px] lg:p-[30px] w-full h-[130px] flex items-center">
+        <div className="w-full h-[100px] px-[30px] pt-[10px] flex items-start">
        <img src={AppLogo} alt="Emdin Logo" className="w-[130px] h-auto object-contain" />
         
       </div>
