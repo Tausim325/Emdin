@@ -4,6 +4,7 @@ import axios from "axios";
 import logo from "../assets/logo.svg";
 import { authDataContext } from "../Context/AuthContext";
 import { userDataContext } from "../Context/UserContext";
+import AppLogo from "../assets/AppLogo.png";
 
 function Login() {
   const [show, setShow] = useState(false);
@@ -44,7 +45,7 @@ function Login() {
   return (
     <div className="w-full min-h-screen bg-[#8a8ac2] pb-[40px] flex flex-col items-center justify-start gap-[10px]">
       <div className="p-[35px] lg:p-[35px] w-full h-[80px] flex items-center">
-        <img src={logo} alt="logo" />
+        <img src={AppLogo} alt="Emdin Logo" />
       </div>
 
       <form
