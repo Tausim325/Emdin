@@ -5,7 +5,7 @@ import { CiSearch } from "react-icons/ci";
 import { AiFillHome } from "react-icons/ai";
 import { FaUserFriends, FaCommentDots, FaBriefcase } from "react-icons/fa";
 import { IoNotifications } from "react-icons/io5";
-import logo from "../assets/Logo.png";
+import Slogo from "../assets/Slogo.png";
 import profile from "../assets/profile.png";
 import { userDataContext } from "../Context/UserContext";
 import { authDataContext } from "../Context/AuthContext";
@@ -140,7 +140,7 @@ function Nav() {
           {/* left part: logo + search */}
           <div className="flex items-center gap-[10px]">
             <img
-              src={logo}
+              src={Slogo}
               alt="logo"
               className="w-[40px] cursor-pointer"
               onClick={() => navigate("/")}
